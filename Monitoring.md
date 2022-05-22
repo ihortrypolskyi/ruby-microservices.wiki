@@ -1,0 +1,16 @@
+For monitoring, all of the microservices - Grafana is being used. It allows to check the status of application responses, crashes, throughput, etc. as well as a health check of the machine application works on.
+
+Gem for gathering all information from the microservices:
+```
+prometheus-client ~> 2.1.0
+```
+
+## Examples of charts you can easily configure in Grafana:
+
+- ### Response time and Requests rate of Auth microservice
+
+![response time and request rate](https://github.com/ihortrypolskyi/ruby-microservices/blob/main/readme-images/auth-response-monitoring.jpeg)
+
+- ### Disk I/O status
+
+![disk I/O status](https://github.com/ihortrypolskyi/ruby-microservices/blob/main/readme-images/system-disk-io-monitoring.jpeg)
